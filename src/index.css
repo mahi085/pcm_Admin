@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* prevent side movement / horizontal overflow in admin UI */
+html, body {
+  overflow-x: hidden;
+}
